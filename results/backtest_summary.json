@@ -1,0 +1,11 @@
+{
+  "cost_model_primary": "0.10% * one-way turnover (0.5 * L1 weight change)",
+  "cost_model_secondary": "0.10% flat whenever lag_state changes",
+  "signal_lag": "state_t used for returns of day t+1 (shift 1)",
+  "sharpe_rf": 0.0,
+  "sixty_forty_bond": "SHY",
+  "sixty_forty_rebalance": "monthly",
+  "nav_figure": "/workspace/regime-aware-alpha/results/nav_comparison.png",
+  "avg_daily_turnover_hmm": 0.03573765129211645,
+  "n_state_switches": 343
+}

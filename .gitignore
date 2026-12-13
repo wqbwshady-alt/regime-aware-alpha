@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+data/raw/daily_prices.parquet
+data/market_data_extended.csv
+data/market_data_through_20260717.csv

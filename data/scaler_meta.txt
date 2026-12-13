@@ -1,0 +1,13 @@
+feature_cols=['ret', 'vol_10', 'vix_chg']
+scaled_cols=['z_ret', 'z_vol_10', 'z_vix_chg']
+scaler_mean=[0.00035821805772107395, 0.009524020885010219, 0.007396519921743846]
+scaler_scale=[0.011686712018469379, 0.007111475324662459, 0.14346851410430647]
+is_start=2002-08-13
+is_end=2017-12-29
+is_n=3874
+oos_start=2018-01-02
+oos_end=2026-12-01
+oos_n=2241
+vix_chg_def=VIX_t / VIX_{t-5} - 1 (percent change over 5 trading days)
+vol_10_def=ret.rolling(10).std() with min_periods=10
+ret_def=ln(SPY_t / SPY_{t-1})

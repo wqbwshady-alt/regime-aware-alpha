@@ -1,0 +1,10 @@
+tickers=['SPY','^VIX','XLV','SHY']
+requested_start=2000-01-01
+requested_end=2026-12-01
+price_field=adjusted close
+download_method=Yahoo Finance rate-limited/403; history through 2026-07-17 from HerdingAI/stock-price-returns parquet (yfinance adjusted mirror); 2026-07-20 through 2026-12-01 appended from Nasdaq historical closes, with cash dividends added back on ex-dividend dates, and CBOE VIX close
+actual_start=2002-07-30
+actual_end=2026-12-01
+n_rows=6125
+note=Intersection starts when SHY has history (~2002 listing). VIX has no dividends so close is used.
+extension=95 trading days. SPY ex-div 2026-09-18 dividend 1.888834; XLV ex-div 2026-09-21 dividend 0.6422; SHY monthly distributions from Nasdaq dividend history. At 2026-07-17 the mirror adjusted close equals the unadjusted close, so the splice has no level jump.

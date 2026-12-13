@@ -1,0 +1,18 @@
+max_abs_diff_across_checks=0.000e+00
+method=prefix score_samples posteriors[-1] vs log-domain forward filter; at sequence end, smoothed posterior equals filtered posterior => causal
+t=50 date_idx max|diff|=0.000e+00 our=[0.0, 0.0, 1.0] prefix_ss=[0.0, 0.0, 1.0]
+t=323 date_idx max|diff|=0.000e+00 our=[0.7304, 0.2694, 0.0002] prefix_ss=[0.7304, 0.2694, 0.0002]
+t=596 date_idx max|diff|=0.000e+00 our=[0.9999, 0.0001, 0.0] prefix_ss=[0.9999, 0.0001, 0.0]
+t=869 date_idx max|diff|=0.000e+00 our=[0.8677, 0.1322, 0.0001] prefix_ss=[0.8677, 0.1322, 0.0001]
+t=1142 date_idx max|diff|=0.000e+00 our=[0.0, 0.0083, 0.9917] prefix_ss=[0.0, 0.0083, 0.9917]
+t=1415 date_idx max|diff|=0.000e+00 our=[0.0, 0.0001, 0.9999] prefix_ss=[0.0, 0.0001, 0.9999]
+t=1688 date_idx max|diff|=0.000e+00 our=[0.0, 0.0024, 0.9976] prefix_ss=[0.0, 0.0024, 0.9976]
+t=1961 date_idx max|diff|=0.000e+00 our=[0.0, 0.0039, 0.9961] prefix_ss=[0.0, 0.0039, 0.9961]
+t=2234 date_idx max|diff|=0.000e+00 our=[0.0002, 0.9995, 0.0003] prefix_ss=[0.0002, 0.9995, 0.0003]
+t=2507 date_idx max|diff|=0.000e+00 our=[0.0, 0.999, 0.001] prefix_ss=[0.0, 0.999, 0.001]
+t=2780 date_idx max|diff|=0.000e+00 our=[0.5867, 0.4131, 0.0002] prefix_ss=[0.5867, 0.4131, 0.0002]
+t=3053 date_idx max|diff|=0.000e+00 our=[0.0115, 0.9881, 0.0004] prefix_ss=[0.0115, 0.9881, 0.0004]
+t=3326 date_idx max|diff|=0.000e+00 our=[0.3682, 0.6314, 0.0004] prefix_ss=[0.3682, 0.6314, 0.0004]
+t=3599 date_idx max|diff|=0.000e+00 our=[0.9999, 0.0001, 0.0] prefix_ss=[0.9999, 0.0001, 0.0]
+t=3873 date_idx max|diff|=0.000e+00 our=[0.9996, 0.0004, 0.0] prefix_ss=[0.9996, 0.0004, 0.0]
+never_used=model.predict on full OOS (Viterbi look-ahead forbidden)
